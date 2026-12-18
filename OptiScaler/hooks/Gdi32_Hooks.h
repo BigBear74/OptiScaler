@@ -88,7 +88,7 @@ static NTSTATUS hkD3DKMTQueryAdapterInfo(const D3DKMT_QUERYADAPTERINFO* data)
             else if (primaryGpu.fsr4Support == FSR4Support::FP8)
             {
                 // Based on 9070xt
-                amd_gpu_info[12] = 152; // gfx12
+                amd_gpu_info[12] = 154; // gfx12
                 amd_gpu_info[13] = 81;
 
                 return 1;
