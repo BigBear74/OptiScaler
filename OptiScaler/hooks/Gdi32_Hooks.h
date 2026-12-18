@@ -89,7 +89,7 @@ static NTSTATUS hkD3DKMTQueryAdapterInfo(const D3DKMT_QUERYADAPTERINFO* data)
             {
                 // Based on 9070xt
                 amd_gpu_info[12] = 154; // gfx12
-                amd_gpu_info[13] = 81;
+                amd_gpu_info[13] = 1;
 
                 return 1;
             }
